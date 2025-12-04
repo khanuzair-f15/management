@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nova Events — Event Management</title>
+
+<style>
+  * { box-sizing: border-box; }
+  body {
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#f4f6fb;
+      color:#0f172a;
+  }
+  img { width:100%; border-radius:10px; }
+  a { text-decoration:none; }
+
+  /* HEADER */
+  header {
+      background:linear-gradient(90deg,#1e3a8a,#2563eb);
+      padding:20px;
+      color:white;
+      border-radius:10px;
+  }
+  .header-row {
+      display:flex;
+      gap:16px;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+  }
+  .brand {
+      display:flex;
+      gap:12px;
+      align-items:center;
+  }
+  .mark {
+      width:52px;
+      height:52px;
+      background:linear-gradient(135deg,#60a5fa,#1e40af);
+      border-radius:10px;
+      color:white;
+      font-weight:800;
+      display:grid;
+      place-items:center;
+      font-size:18px;
+  }
+  .brand h1 {
+      margin:0;
+      font-size:20px;
+  }
+  .brand p {
+      margin:0;
+      font-size:13px;
+      color:#dbeafe;
+  }
+
+  nav {
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+  }
+  nav a {
+      padding:8px 10px;
+      border-radius:6px;
+      color:white;
+      font-weight:600;
+      font-size:14px;
+  }
+  nav a:hover {
+      background:rgba(255,255,255,0.15);
+  }
+
+  .wrap {
+      width:90%;
+      max-width:1150px;
+      margin:28px auto;
+  }
+
+  /* HERO */
+  .hero {
+      text-align:center;
+      margin:20px 0 28px;
+  }
+  .hero h2 {
+      font-size:26px;
+      margin:0;
+  }
+  .hero p {
+      color:#475569;
+      margin-top:8px;
+  }
+
+  
+  .section { margin-bottom:30px; }
+  .section h2 { text-align:center; margin-bottom:14px; }
+
+   
+  .cards {
+      display:flex;
+      flex-wrap:wrap;
+      gap:20px;
+      justify-content:center;
+  }
+  .event {
+      width:300px;
+      background:white;
+      border-radius:12px;
+      box-shadow:0 8px 24px rgba(12,18,30,0.06);
+      min-height:380px;
+      display:flex;
+      flex-direction:column;
+      overflow:hidden;
+  }
+  .media { height:170px; overflow:hidden; }
+  .media img { height:100%; object-fit:cover; }
+
+  .body {
+      padding:14px;
+      display:flex;
+      flex-direction:column;
+      flex:1;
+  }
+  .event h3 {
+      margin:0;
+      font-size:18px;
+  }
+  .date {
+      color:#0f5fa8;
+      font-weight:bold;
+      font-size:14px;
+      margin-top:6px;
+  }
+  .place {
+      font-size:13px;
+      color:#475569;
+  }
+  .desc {
+      color:#334155;
+      line-height:1.4;
+      font-size:14px;
+      margin:10px 0;
+      flex:1;
+  }
+
+  .btn {
+      background:linear-gradient(90deg,#06b6d4,#0ea5a9);
+      color:white;
+      padding:10px;
+      border-radius:8px;
+      font-weight:bold;
+      text-align:center;
+      cursor:default;
+  }  ES */
+  .services {
+      display:flex;
+      flex-wrap:wrap;
+      gap:16px;
+      justify-content:center;
+  }
+  .service {
+      width:220px;
+      background:white;
+      padding:14px;
+      border-radius:10px;
+      text-align:center;
+      box-shadow:0 8px 24px rgba(12,18,30,0.06);
+  }
+ 
+  .book-box {
+      background:white;
+      padding:16px;
+      border-radius:12px;
+      box-shadow:0 8px 24px rgba(12,18,30,0.06);
+      max-width:650px;
+      margin:0 auto;
+  }
+
+  
+  footer {
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:18px;
+      border-radius:10px;
+      margin-top:30px;
+  }
+
+  @media(max-width:520px){
+      .event { width:100%; }
+      nav { justify-content:center; }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+ 
+<header>
+    <div class="header-row">
+        <div class="brand">
+            <div class="mark">NE</div>
+            <div>
+                <h1>Nova Events</h1>
+                <p>We throw events so you don’t lose your mind.</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#events">Events</a>
+            <a href="#services">Stuff we do</a>
+            <a href="#booking">Booking</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+ 
+<section class="hero">
+    <h2>Your event, our headache. Perfect combo 😎</h2>
+    <p>Birthdays, launches, weddings — you dream it, we somehow pull it off.</p>
+</section>
+
+ 
+<section id="events" class="section">
+    <h2>Events we’re cooking 🔥</h2>
+
+    <div class="cards">
+
+        <div class="event">
+            <div class="media"><img src="https://picsum.photos/id/1012/800/500"></div>
+            <div class="body">
+                <h3>Campus Summit</h3>
+                <div class="date">May 24, 2026</div>
+                <div class="place">Uni Main Hall</div>
+                <p class="desc">Chill talks, iced coffee, networking… you know the vibe.</p>
+                <div class="btn">Book Now</div>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="media"><img src="https://picsum.photos/id/1005/800/500"></div>
+            <div class="body">
+                <h3>Beach Party</h3>
+                <div class="date">June 12, 2026</div>
+                <div class="place">Blue Bay Shore</div>
+                <p class="desc">Sunset, music, lights — basically Insta story material.</p>
+                <div class="btn">Book Now</div>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="media"><img src="https://picsum.photos/id/1056/800/500"></div>
+            <div class="body">
+                <h3>Launch Night</h3>
+                <div class="date">July 02, 2026</div>
+                <div class="place">Rooftop, Downtown</div>
+                <p class="desc">Product launch but make it aesthetic and dramatic.</p>
+                <div class="btn">Book Now</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+  
+<section id="services" class="section">
+    <h2>What we actually do 💀</h2>
+
+    <div class="services">
+        <div class="service">
+            <h3>Full Planning</h3>
+            <p>We talk to vendors so you don’t have to deal with their “sir aapka budget?” trauma.</p>
+        </div>
+
+        <div class="service">
+            <h3>On-Day Crew</h3>
+            <p>We run around, you chill and take pics looking rich.</p>
+        </div>
+
+        <div class="service">
+            <h3>Lights & Sound</h3>
+            <p>Speakers that don’t crack, lights that don’t blind — balance ✨.</p>
+        </div>
+    </div>
+</section>
+ 
+   
+    </div>
+</section>
+
+ 
+<footer>
+    © 2025 Nova Events — Made with zero sleep and too much caffeine 🙌
+</footer>
+
+</div>
+
+</body>
+</html>
